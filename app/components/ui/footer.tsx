@@ -2,6 +2,11 @@ import Link from 'next/link'
 
 const links = [
   {
+    href: '/cv/index.html ',
+    label: 'CV',
+    external: true,
+  },
+  {
     href: 'https://github.com/benebene84',
     label: 'GitHub',
     external: true,

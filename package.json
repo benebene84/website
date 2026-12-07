@@ -18,20 +18,20 @@
     "@base-ui/react": "^1.9.0",
     "@giscus/react": "^3.1.0",
     "geist": "1.9.2",
-    "lucide-react": "^1.83.0",
-    "next": "16.4.6",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@content-collections/core": "^0.15.3",
+    "@biomejs/biome": "^2.6.10",
+    "@content-collections/core": "^0.15.5",
     "@content-collections/mdx": "^0.2.2",
-    "@content-collections/next": "^0.2.11",
+    "@content-collections/next": "^0.2.12",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.11",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "postcss": "^8.5.34",
@@ -45,7 +45,7 @@
     "not dead"
   ],
   "overrides": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0"
   }
 }
